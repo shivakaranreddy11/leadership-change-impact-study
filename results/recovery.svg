@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="720" height="400" fill="#fff"/>
+<text x="40" y="34" font-size="18" font-weight="bold" fill="#1B365D">Struggling teams recover with or without a new coach</text>
+<text x="40" y="56" font-size="12.5" fill="#4A5568">Points per match, adjusted for venue and opponent. 94 Bundesliga dismissals, 2009/10 to 2025/26</text>
+<line x1="80" x2="520" y1="330.0" y2="330.0" stroke="#E2E8F0"/><text x="70" y="334.0" font-size="12" text-anchor="end" fill="#4A5568">0.50</text>
+<line x1="80" x2="520" y1="267.5" y2="267.5" stroke="#E2E8F0"/><text x="70" y="271.5" font-size="12" text-anchor="end" fill="#4A5568">0.75</text>
+<line x1="80" x2="520" y1="205.0" y2="205.0" stroke="#E2E8F0"/><text x="70" y="209.0" font-size="12" text-anchor="end" fill="#4A5568">1.00</text>
+<line x1="80" x2="520" y1="142.5" y2="142.5" stroke="#E2E8F0"/><text x="70" y="146.5" font-size="12" text-anchor="end" fill="#4A5568">1.25</text>
+<line x1="80" x2="520" y1="80.0" y2="80.0" stroke="#E2E8F0"/><text x="70" y="84.0" font-size="12" text-anchor="end" fill="#4A5568">1.50</text>
+<line x1="150" x2="450" y1="292.5" y2="139.7" stroke="#C2410C" stroke-width="3"/>
+<circle cx="150" cy="292.5" r="5" fill="#C2410C"/>
+<circle cx="450" cy="139.7" r="5" fill="#C2410C"/>
+<text x="535" y="143.7" font-size="13" font-weight="bold" fill="#C2410C">Coach dismissed: 1.26</text>
+<line x1="150" x2="450" y1="287.0" y2="177.1" stroke="#1B365D" stroke-width="3"/>
+<circle cx="150" cy="287.0" r="5" fill="#1B365D"/>
+<circle cx="450" cy="177.1" r="5" fill="#1B365D"/>
+<text x="535" y="181.1" font-size="13" font-weight="bold" fill="#1B365D">Coach kept: 1.11</text>
+<text x="150" y="365" font-size="13" text-anchor="middle" fill="#1F2933">Previous 6 matches</text>
+<text x="450" y="365" font-size="13" text-anchor="middle" fill="#1F2933">Next 8 matches</text>
+</svg>
